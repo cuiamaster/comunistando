@@ -1,8 +1,18 @@
 [
   {
     "country": "Rússia",
+    "title": "Ataques russos matam 5 e ferem 40 na região ucraniana de Zaporíjia",
+    "summary": "Uma autoridade ucraniana disse que as forças russas realizaram 20 ataques aéreos, 99 ataques de artilharia e 605 ataques de drones contra a cidade de Zaporíjia e comunidades próximas em um período de 24 horas.",
+    "publishedAt": "2026-12-06T14:50:39.000Z",
+    "sourceName": "www.themoscowtimes.com",
+    "sourceUrl": "https://www.themoscowtimes.com/2026/12/06/russian-attacks-kill-5-wound-40-in-ukraine-s-zaporizhzhia-region-a812461",
+    "imageUrl": "https://images.weserv.nl/?url=static.themoscowtimes.com%2Fimage%2Farticle_1360%2F8f%2F296d7dbbfc2fd5f4.jpg",
+    "permalink": "/noticias/russia-ataques-russos-matam-5-e-ferem-40-na-regiao-ucraniana-de-zaporijia.html"
+  },
+  {
+    "country": "Rússia",
     "title": "Kremlin diz que quer que os europeus esclareçam sua posição sobre as negociações com a Ucrânia",
-    "summary": "Peskov falou depois que uma suposta transcrição veio à tona esta semana de uma alegada conversa entre os líderes do Reino Unido e da França discutindo a necessidade de manter a guerra em andamento.",
+    "summary": "Peskov falava depois que uma suposta transcrição veio à tona esta semana de uma alegada conversa entre os líderes da Grã-Bretanha e da França discutindo a necessidade de manter a guerra em andamento.",
     "publishedAt": "2026-12-05T15:15:02.000Z",
     "sourceName": "www.themoscowtimes.com",
     "sourceUrl": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
@@ -12,7 +22,7 @@
   {
     "country": "Rússia",
     "title": "12 mortos em ataques russos na Ucrânia, com uma barragem importante como alvo",
-    "summary": "As autoridades disseram que a Rússia disparou 25 mísseis de cruzeiro, 123 drones de longo alcance e um número não especificado de mísseis balísticos.",
+    "summary": "As autoridades disseram que a Rússia disparou 25 mísseis de cruzeiro, 123drones de longo alcance e um número não especificado de mísseis balísticos.",
     "publishedAt": "2026-12-05T12:37:51.000Z",
     "sourceName": "www.themoscowtimes.com",
     "sourceUrl": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
@@ -20,53 +30,43 @@
     "permalink": "/noticias/russia-12-mortos-em-ataques-russos-na-ucrania-com-uma-barragem-importante-como-alvo.html"
   },
   {
-    "country": "Rússia",
-    "title": "Financista nascido na Rússia e presidente da FIDE responde a acusações de fraude nos EUA",
-    "summary": "A empresa de Turlov, a Freedom Holding, é acusada de dever aos clientes cerca de US$ 4 bilhões em títulos.",
-    "publishedAt": "2026-12-05T10:56:50.000Z",
-    "sourceName": "www.themoscowtimes.com",
-    "sourceUrl": "https://www.themoscowtimes.com/2026/12/05/russian-born-financier-fide-president-faces-fraud-charges-in-u-s-a812458",
-    "imageUrl": "https://images.weserv.nl/?url=static.themoscowtimes.com%2Fimage%2Farticle_1360%2Fe1%2Fafp-20261122-d8ay7ke-v1-highres-chesssuifideworldchampionshi.jpg",
-    "permalink": "/noticias/russia-financista-nascido-na-russia-e-presidente-da-fide-responde-a-acusacoes-de-fraude-nos-eua.html"
-  },
-  {
     "country": "Cuba",
-    "title": "Líder do Hezbollah anuncia mobilização política e popular no Líbano",
-    "summary": "Beirute, 5 de dez. (Prensa Latina) O secretário-geral do grupo de resistência Hezbollah, Naim Qassem, anunciou hoje o início de um movimento político e popular para defender a continuidade de sua organização. O post Líder do Hezbollah anuncia mobilização política",
-    "publishedAt": "2026-12-05T18:37:17.000Z",
+    "title": "Líder democrata do Senado dos EUA: \"É hora de passar a tocha\"",
+    "summary": "Washington, 6 de dez. (Prensa Latina) O líder reeleito do grupo democrata no Senado dos Estados Unidos, Chuck Schumer, anunciou seus planos de se aposentar em 2028, encerrando uma carreira política de quase meio século, segundo uma entrevista publicada hoje. O po",
+    "publishedAt": "2026-12-06T18:30:29.000Z",
     "sourceName": "www.prensa-latina.cu",
-    "sourceUrl": "https://www.prensa-latina.cu/2026/12/05/lider-de-hezbola-anuncia-movilizacion-politica-y-popular-en-libano/",
+    "sourceUrl": "https://www.prensa-latina.cu/2026/12/06/lider-democrata-del-senado-de-eeuu-es-hora-de-pasar-la-antorcha/",
     "imageUrl": "https://images.weserv.nl/?url=www.prensa-latina.cu%2Fwp-content%2Fuploads%2F2024%2F05%2Fsoporte-news-pl-1.jpg",
-    "permalink": "/noticias/cuba-lider-do-hezbollah-anuncia-mobilizacao-politica-e-popular-no-libano.html"
+    "permalink": "/noticias/cuba-lider-democrata-do-senado-dos-eua-e-hora-de-passar-a-tocha.html"
   },
   {
     "country": "Cuba",
-    "title": "Liga Parlamentar Peru-Cuba manifesta solidariedade diante da provocação aérea",
-    "summary": "Lima, 5 de nov. (Prensa Latina) A Liga Parlamentar de Amizade Peru-Cuba expressa sua profunda solidariedade ao povo e ao governo de Cuba diante da intrusão de um avião.que violó la soberanía aérea de la Isla, acto que definió como una provocación. The p",
-    "publishedAt": "2026-12-05T18:28:46.000Z",
+    "title": "Na Argentina, trabalhadores repudiam a violação da soberania cubana",
+    "summary": "Buenos Aires, 6 de dez. (Prensa Latina) A Confederação Latino-Americana e Caribenha de Funcionários Públicos (CLATE) repudiou a \"flagrante violação do espaço aéreo e dasoberanía de Cuba”, y ratificó que “Cuba NO está sola”, en una declaración firmada por s",
+    "publishedAt": "2026-12-06T18:27:28.000Z",
     "sourceName": "www.prensa-latina.cu",
-    "sourceUrl": "https://www.prensa-latina.cu/2026/12/05/liga-parlamentaria-peru-cuba-solidaria-ante-provocacion-aerea/",
-    "imageUrl": "https://images.weserv.nl/?url=www.prensa-latina.cu%2Fwp-content%2Fuploads%2F2024%2F05%2Fsoporte-news-pl-1.jpg",
-    "permalink": "/noticias/cuba-liga-parlamentar-peru-cuba-manifesta-solidariedade-diante-da-provocacao-aerea.html"
+    "sourceUrl": "https://www.prensa-latina.cu/2026/12/06/desde-argentina-trabajadores-repudian-violacion-de-soberania-cubana/",
+    "imageUrl": "https://images.weserv.nl/?url=www.prensa-latina.cu%2Fwp-content%2Fuploads%2F2026%2F12%2FCuba-no-esta-sola-1.jpg",
+    "permalink": "/noticias/cuba-na-argentina-trabalhadores-repudiam-a-violacao-da-soberania-cubana.html"
   },
   {
     "country": "Cuba",
-    "title": "Chilenos prestaram homenagem a 93 comunistas mortos durante a ditadura",
-    "summary": "Santiago do Chile, 5 de dez. (Prensa Latina) Com um ato multitudinário na esplanada do Museu da Memória e dos Direitos Humanos, chilenos prestaram homenagem aos militantes do Partido e da Juventude Comunistas assassinados pela ditadura há 50 anos. The post",
-    "publishedAt": "2026-12-05T18:20:43.000Z",
+    "title": "Armas e munições são apreendidas no porto da Guatemala",
+    "summary": "Cidade da Guatemala, 6 de dezembro (Prensa Latina) A Polícia Nacional Civil (PNC) da Guatemala informou hoje a apreensão de cinco armas de fogo e mil munições em um armazém em Puerto Barrios, localizado no departamento oriental de Izabal. A publicação \"Apreendem armas\"",
+    "publishedAt": "2026-12-06T18:11:55.000Z",
     "sourceName": "www.prensa-latina.cu",
-    "sourceUrl": "https://www.prensa-latina.cu/2026/12/05/chilenos-rindieron-homenaje-a-93-comunistas-caidos-en-dictadura/",
-    "imageUrl": "https://images.weserv.nl/?url=www.prensa-latina.cu%2Fwp-content%2Fuploads%2F2026%2F12%2FActo-1.11-1.jpg",
-    "permalink": "/noticias/cuba-chilenos-prestaram-homenagem-a-93-comunistas-mortos-durante-a-ditadura.html"
+    "sourceUrl": "https://www.prensa-latina.cu/2026/12/06/incautan-armas-y-municiones-en-puerto-de-guatemala/",
+    "imageUrl": "https://images.weserv.nl/?url=www.prensa-latina.cu%2Fwp-content%2Fuploads%2F2026%2F12%2Fpuerto-barrios-1.jpg",
+    "permalink": "/noticias/cuba-armas-e-municoes-sao-apreendidas-no-porto-da-guatemala.html"
   },
   {
     "country": "Laos",
-    "title": "O Laos assume a responsabilidade pela plataforma nacional de dados nutricionais desenvolvida com o apoio da União Europeia",
-    "summary": "A entrega ocorreu em uma reunião em Vienciana, aberta pelo Dr. Sitthiroth Rasphone, Vice-Ministro das Finanças, e contou com a presença de cerca de 60 representantes de ministérios do governo e parceiros de desenvolvimento, além de autoridades das seis províncias onde a NIPN",
-    "publishedAt": "2026-12-05T18:40:24.790Z",
+    "title": "O larb do Laos e a culinária chinesa recebem reconhecimento da UNESCO, celebrando a diversidade cultural",
+    "summary": "O reconhecimento das duas tradições culinárias no mesmo dia celebra a riqueza de diferentes culturas e sua capacidade de compartilhar tradições, preservando suas identidades distintas. No Laos, o larb é mais do que um prato popular; é um símbolo importante de",
+    "publishedAt": "2026-12-06T18:35:11.970Z",
     "sourceName": "kpl.gov.la",
-    "sourceUrl": "https://kpl.gov.la/EN/detail.aspx?id=112160",
-    "imageUrl": "https://images.weserv.nl/?url=kpl.gov.la%2FMedia%2FUpload%2FNews%2FHot%2F2026%2F12%2F04%2FWhatsApp%252520Image%2525202026-12-04%252520at%25252015.05.04.jpeg",
-    "permalink": "/noticias/laos-o-laos-assume-a-responsabilidade-pela-plataforma-nacional-de-dados-nutricionais-desenvolvida-com-o-apoio-da-uniao-e.html"
+    "sourceUrl": "https://kpl.gov.la/EN/detail.aspx?id=112163",
+    "imageUrl": "https://images.weserv.nl/?url=kpl.gov.la%2FMedia%2FUpload%2FNews%2FHot%2F2026%2F12%2F05%2FFB_IMG_1796460441663.jpg",
+    "permalink": "/noticias/laos-o-larb-do-laos-e-a-culinaria-chinesa-recebem-reconhecimento-da-unesco-celebrando-a-diversidade-cultural.html"
   }
 ]
